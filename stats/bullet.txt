@@ -1,0 +1,5 @@
+whiteWins: 0
+blackWins: 0
+ties: 0
+whiteCheckmates: 0
+blackCheckmates: 0
